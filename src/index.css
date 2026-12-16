@@ -1,0 +1,114 @@
+:root {
+  /* Brand Color Palette */
+  --color-ink: #0f233c;
+  --color-ink-deep: #091728;
+  --color-ink-light: #1d3859;
+  --color-ink-muted: #4b5d73;
+
+  --color-white: #ffffff;
+  --color-cream: #faf7f2;
+  --color-beige: #f2ebe0;
+  --color-sand: #e5dccd;
+  --color-border: #dfd5c5;
+
+  --color-gold: #a98650;
+  --color-gold-light: #c6a876;
+  --color-gold-tint: rgba(169, 134, 80, 0.12);
+
+  --color-success: #2a634b;
+  --color-success-bg: #eef6f2;
+  --color-error: #9c3434;
+  --color-error-bg: #fdf1f1;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Elevation & Borders */
+  --shadow-subtle: 0 4px 20px rgba(15, 35, 60, 0.05);
+  --shadow-card: 0 10px 30px rgba(15, 35, 60, 0.07);
+  --shadow-elevated: 0 18px 44px rgba(15, 35, 60, 0.12);
+
+  /* Radii (restrained editorial aesthetic) */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  /* Layout & Transitions */
+  --max-width: 1200px;
+  --nav-height: 78px;
+  --transition-fast: 180ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-height);
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  color: var(--color-ink);
+  font-weight: 500;
+  line-height: 1.18;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
