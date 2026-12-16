@@ -1,16 +1,35 @@
-# React + Vite
+# Prana Sanctuary — Yoga & Mindfulness Center
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive yoga and mindfulness center website built with **React.js (JSX)**, **Vite**, **HTML**, and **CSS**.
 
-Currently, two official plugins are available:
+## Local Development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Production Build & Lint
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm run lint
+npm run build
+npm run preview
+```
 
-## Expanding the Oxlint configuration
+## Deploying to Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+This project is pre-configured for Vercel via `vercel.json`, `.vercelignore`, and `engines.node` (`22.x`) in `package.json`.
+
+### Option 1: Deploy via GitHub Integration (Recommended)
+1. Push your latest commits to GitHub (`main` branch).
+2. In the [Vercel Dashboard](https://vercel.com/new), click **Add New → Project** and import `Sahana-2324/Yoga`.
+3. Vercel automatically detects `vercel.json` (`Framework: Vite`, `Build Command: npm run build`, `Output Directory: dist`).
+4. Click **Deploy**.
+
+### Option 2: Deploy via Vercel CLI
+```bash
+npm i -g vercel
+vercel
+vercel --prod
+```
